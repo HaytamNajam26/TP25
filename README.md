@@ -14,48 +14,9 @@ Le système est composé des services suivants :
 *   **PhpMyAdmin** (Port 8081) : Interface d'administration pour la base de données MySQL.
 
 ## Screenshots
+<img width="2315" height="828" alt="image" src="https://github.com/user-attachments/assets/2ddc4dce-3c8e-4537-b74c-202eeffc5139" />
+<img width="1611" height="910" alt="image" src="https://github.com/user-attachments/assets/f756bd46-0d7a-471b-acc9-c6ef7b4de6bf" />
+<img width="2235" height="866" alt="image" src="https://github.com/user-attachments/assets/ea8e5c5b-28ab-4e56-bf57-6086d81e61c0" />
 
-<!-- Placez vos captures d'écran ici -->
 
-### Vue d'ensemble de l'architecture
-![Architecture Diagram](PLACEHOLDER_LINK_1)
 
-### Interface Consul
-![Consul Dashboard](PLACEHOLDER_LINK_2)
-
-### Exemple de requête API
-![API Request](PLACEHOLDER_LINK_3)
-
----
-
-## Prérequis
-
-*   Docker
-*   Docker Compose
-
-## Comment lancer le projet
-
-1.  Assurez-vous que Docker est en cours d'exécution.
-2.  À la racine du projet, exécutez la commande suivante :
-
-```bash
-docker-compose up -d --build
-```
-
-3.  Vérifiez que tous les conteneurs sont en cours d'exécution via `docker ps`.
-
-## Accès aux services
-
-*   **Consul Dashboard** : [http://localhost:8500](http://localhost:8500)
-*   **PhpMyAdmin** : [http://localhost:8081](http://localhost:8081)
-*   **Gateway** : [http://localhost:8888](http://localhost:8888)
-
-## Structure du Projet
-
-```
-TP25/
-├── car/            # Service Voiture
-├── client/         # Service Client
-├── gateway/        # Service Gateway
-└── docker-compose.yml
-```
